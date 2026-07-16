@@ -1,2 +1,10 @@
-# Tecno-KM4-TWRP
-Making TWRP file for Tecno spark go 2 KM4 mobile
+# Android device tree for TECNO TSSI (tssi)
+
+```
+#
+# Copyright (C) 2026 The Android Open Source Project
+# Copyright (C) 2026 SebaUbuntu's TWRP device tree generator
+#
+# SPDX-License-Identifier: Apache-2.0
+#
+```
